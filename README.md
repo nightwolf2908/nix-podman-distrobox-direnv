@@ -130,3 +130,6 @@ Permite correr distribuciones completas encima de Podman integradas con tu carpe
    end
    ```
 3. **Puertos en Podman:** Al correr sin `root`, usa siempre puertos mayores a `1024` (ej. `8080:80` en lugar de `80:80`).
+
+<img width="1366" height="768" alt="Captura desde 2026-11-28 14-17-22" src="https://github.com/user-attachments/assets/10900cdc-78bc-4376-a30e-4446e87aaf39" />
+
